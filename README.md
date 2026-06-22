@@ -292,12 +292,6 @@ The spec helped most by forcing a concrete taxonomy and a concrete evaluation pl
 
 The main divergence was the source change: the original plan started with Reddit/NBA discourse, but access limitations pushed the implementation to Hacker News. I also ended up using a balanced HN seed dataset generated from the raw public corpus instead of a purely manual annotation pass, which made the repo runnable but means the labels should be spot-checked carefully before treating the model as final.
 
-## Status
-
-This repo now contains the public-source data pipeline, the balanced Hacker
-News seed dataset, and the pasted Colab evaluation artifacts. The remaining
-manual task is to copy the notebook's per-example sample classifications into
-the README if you want that subsection fully complete.
 
 ## LOOM Video
 
