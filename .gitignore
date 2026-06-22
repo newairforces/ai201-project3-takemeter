@@ -1,0 +1,20 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+
+# Local model artifacts and exports
+models/
+checkpoints/
+outputs/
+*.pt
+*.bin
+*.safetensors
+
+# Optional local scratch files
+scratch/

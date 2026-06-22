@@ -1,0 +1,783 @@
+text,label,notes,source,permalink,created_utc,post_id,kind
+Did my old job only exist because of fraud?,news,hn story seed,hn:top:story,https://news.ycombinator.com/item?id=48622867,1782078053,48622867,story
+"I'm sorry, this sucks.  It must be painful to know that you were used to defraud people, and that you worked for years on something which was never intended to be successful.
+
+From my perspective, you're a victim of this fraud too.  I think the pursuit of meaningful work is an important way many people find meaning in life, and it sucks that someone took advantage of you.  From this piece, I get the impression that you would never have spent so much time and effort on this role if you had known it was just a way to scam investors.
+
+So, don't be hard on yourself.  It's normal to feel guilty, but if you didn't have a perspective on the entire company or knowledge of the fraud, I don't know what you could have done.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625990,1782105519,48625990,comment
+"As a junior software engineer, I worked at a large UK bank.
+
+Senior management routinely seem baffled that they could announce redundancies or hiring freezes, yet technology costs would continue to rise.
+
+One pattern I saw repeatedly was a contractor being let go, only to return via a large outsourcing provider. The provider must have added a substantial markup despite supplying the same engineer back to the same team, without having incurred any procurement costs.
+
+I once asked a more senior colleague how this made any sense. His answer stuck with me:
+
+""You can’t stop people from doing their jobs. If someone thinks their job is to deliver X, they’ll find a way to deliver X. Sometimes that means working around processes and incentives in ways that look very strange from the outside.""",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623671,1782084423,48623671,comment
+"I worked for Advanced Network and Services, which operated the NSFNET and was later acquired by America Online. Then one day the company was acquired by WorldCom. A few years later the CEO was sentenced to 25 years in prison for a ~$10 billion fraud. As a systems administrator I knew nothing about any of that, but I could tell that the new management included a lot of players and empire builders. That's the signal that told me to quit a few months after the acquisition. Employees were invited to invest their retirement savings in a mutual fund that contained only WorldCom stock. Many of them lost everything. Pay attention to those signals.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623889,1782086411,48623889,comment
+"I was on a government project where I found out I was being fraudulently billed on my hours. It was towards the end of the year and my manager was trying to use up the budget of the client. Although this is normal in the private sector I told him from the beginning that you can't do this on a government project.
+
+The project was $1M+ which was enough for prison time. He had gone into our billing software and edited my entries - it wasn't as if he was submitting the fraudulent totals only - he was changing what I was entering.
+
+I gathered as much documentation as I cloud and went to a law firm. They told me I had two options - report it to the Government Accounting Office or report it to the head of the project, an academic.
+
+So I simultaneously resigned and reported it to the professor. I covered my butt. I'm pretty sure the professor hid the fraudulent billing but I didn't look into afterwards because basically that was what I was hoping he'd do so I wouldn't have to go to court and defend that my reported hours weren't really mine.
+
+The full project was eventually awarded to another academic group.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623332,1782081637,48623332,comment
+"I was briefly employed by a robotics company in the US ... robotics is too nice: glorified if/then/else is better.
+
+The owner was the son of an old school magnate out of PA.
+
+Among other things his line has always stuck with me: ""A whale that surfaces is soon harpooned.""
+
+The company never made money. I think the whole thing was run as a loss on purpose for tax purposes. I became tired of the head manager/engineer combo (big fish in this tiny, tiny world) and left.
+
+Even they knew this company was never really trying to do anything serious. Strange indeed",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623778,1782085334,48623778,comment
+"<a href=""https://hannahhowell.com/stuart-frost-drained-14m-from-investors-startups-and-walked-away-for-150k/"" rel=""nofollow"">https://hannahhowell.com/stuart-frost-drained-14m-from-inves...</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625029,1782096410,48625029,comment
+"Why does any of this actually matter? Why were you shaken?
+
+You weren’t committing fraud. You did real work. Now you’re in the US with a family and a career.
+
+Happy Father’s Day.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623280,1782081226,48623280,comment
+"Fraud aside, I think a more common thought among developers is
+
+> Did my old job only exist because the Product Owners didn't realize we didn't have product-market fit?",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623475,1782082830,48623475,comment
+"If we can see far, it is because we are standing on the shoulders of tyrants.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623519,1782083137,48623519,comment
+"As someone who 'grew up' my career in Silicon Valley my first exposure to this sort of shenanigans was during the dot com bubble, where general partners at newish VC firms were fleecing limited partners (GP's got a salary to 'manage' the fund, LP's were the source of money for the funds.) They would tell the LPs well only one in ten is a real banger, looks like the fund you invested in wasn't a winner.
+
+It reminded me a lot of the Bill Cosby skit about the game Keno, he used an example of a Keno Card that had two numbers on it, you picked one and took it up to the cashier with your $1 bet, the cashier drew a number and said, ""Sorry not your number, try again.""
+
+The sad truth was that a lot of people who had become wealthy because they happened to be working at a company that went public and had stock, were not particularly sophisticated when it came to the reality that even people ""like you"" were not your friends. I spent my Jr High/High School years in Las Vegas and got to see so many 'confidence men' fleece tourists with so many schemes. There is a great book called 'The Confidence Game' by Maria Konnikova. It is excellent and reading it you'll come to understand that not only is it possible for even 'smart' people to be taken, there are lots of people who work on being good at it.
+
+But taking all of that into consideration, if you worked at a company, did your job to the best of your ability, and it turned out that it was a ""fake"" job because some third party was using it as part of a scam, you aren't part of the scam. Any more than happening to be in a bus when the driver whose been drinking kills a pedestrian. You aren't responsible for that pedestrians death and you're not being on the bus wouldn't have changed anything. So you can let that go.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625557,1782101361,48625557,comment
+"I vaguely recall a story about an employee who discovered that their company's sales department was acquiring a lot of new customers to hit some metrics, but rarely actually closing the deal. The employee spent months chasing up incomplete sales orders, and discovered that the sales department's apparent success was illusory.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623968,1782087332,48623968,comment
+"I worked for a company that did opt-in spam email. Their main offices were in Silicon Valley, but they had a startup thing in LA that I worked at. Ostensibly we were building a self-service email campaign app to be bundled with Weblogic Commerce Server (which itself was basically DOA).
+
+It became pretty obvious to me from the get-go that nothing was being built, and the startup was just siphoning money off the parent company. I'm not sure if there was any fraud going on beyond a bunch of people collecting a paycheck.
+
+I think the boss was skimming off of the captive H1Bs, and there was a guy in NYC who never did anything as far as I could tell. I wouldn't be surprised if there was some kind of kickback going on there.
+
+My first day, I went out for sushi with the top devs, who proceeded to tell one horror story after another about the boss. Awesome way to start a job. I lasted 3 months.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624013,1782087665,48624013,comment
+"At the risk of injecting recent US politics into this, the shipyard I used to work at had five employees laid off under DOGE and replaced by the exact same individuals (there aren't actually that many naval architects in the US), now working as contractors at a higher base pay. I feel like there's a lot of that out there.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625157,1782097433,48625157,comment
+"In my experience, it's probably due to differences in budget line items. Usually, regular labor costs and outsourcing costs are budgeted separately. Some teams may not have the authority to hire an additional full-time employee, but they do have the authority to use external contractors. On top of that, the internal political landscape differs as well. When it comes to office politics, increasing headcount in a particular department means increasing that department's influence. There are also additional benefits and administrative costs that come with hiring permanent staff. Moreover, standard contracts usually come with overhead for contract management personnel and procedural costs, and these are often handled by the vendor side. In other words, direct employment comes with long-term responsibilities for performance and benefits, but when you outsource, most of that liability shifts to the external vendor.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625954,1782105082,48625954,comment
+"when i worked for an australian bank, one co-worker in a nearby team had been working on the the banks systems as a sysadmin for over a decade.
+
+the bank would go through cycles of ""we need to reduce our headcount and outsource everything"" and then 4 years later ""we need to reduce spend on contractors and retain more knowledge and expertise in house"". he'd survived multiple waves of it, switching back and forth between being an employee or a contractor through some external agency, as management trends changed, while essentially doing the same job.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624256,1782089617,48624256,comment
+"I've seen that in a large management consultancy company. Part of their risk management procedures (both for the company and in terms of some EU law) meant they couldn't keep contractors for longer than x years. They'd have to convert to employee or separate for 12 months.
+
+Bit that doesn't really work in knowledge systems. Even with the best documentation people will build up knowledge that no one has, and their departure is costly.
+
+Equally at the end of their contract a lot of time will need to be spend on a handover which slows down others even more.
+
+So what happened? The contractor went via another middle man, which checked the correct boxes on the form, and everybody was happy.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623912,1782086671,48623912,comment
+"I have a friend who left BigCo and then rejoined it as a contractor, plus some additional employees that he manages now.  He cynically says ""My job is to convert OpEx to CapEx when the finance department tells some director they can't have more headcount.""",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624636,1782092795,48624636,comment
+I feel like Worldcom got a modest amount of press coverage at the time but probably would have gotten a lot more if it hadn’t been front-run by the Enron scandal.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624063,1782088010,48624063,comment
+"Okay… do you not feel culpable at some point? Do you feel no obligation to expose these various individuals fleecing the tax payers? Your boss, the academics, and everyone else who participated or knows and remains silent. Obviously, you are now in the later group.
+
+Yes I know it’s not all that rare, BECAUSE people can’t be bothered to blow the whistle.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623822,1782085741,48623822,comment
+"That's particularly egregious because there's a time-honored way to do this legally, namely have you shave yaks for 80 hours a week towards the end of the fiscal year (lot of USG contractors are skipping their vacations this summer for that exact reason).",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625166,1782097560,48625166,comment
+Someone hasn't heard of qui tam,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624349,1782090396,48624349,comment
+"That was your mistake. The grant recipient or department has as much incentive to fully spend the money as your consultant boss does to bill it. It's a implied understanding.
+
+Spend the budget or next time people will ask why you need all that money when you didn't spend it last time. Expensive projects are important projects. Important projects make careers. That is baked in several layers deep. You'd need to report it to a waste and fraud line, ombudsman, or similar.
+
+I'm not sure its unusual enough to bother, though.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623490,1782082977,48623490,comment
+"> The owner was the son of an old school magnate out of PA.
+
+If you have a lot of money it’s fun to LARP the startup life. The experience working for such a company is highly varied and completely depends on the personality of the founder. But even if it’s a healthy place, it’s usually a black hole from a career development POV.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624137,1782088641,48624137,comment
+"fwiw, you’ve perfectly described the feeling of working for a “tax write-off” and how to recognize those vibes.
+
+It could’ve been worse, it could’ve been a fraud! But it’s merely a business designed to lose money. It won’t land you in jail but it’s not a place anyone would advance a career.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625493,1782100844,48625493,comment
+"> robotics is too nice: glorified if/then/else is better.
+
+I have been on the other side of this, building a frontend that connected to an external service robot that we, with a 5 minute script, managed to successfully prove internally was just a if/then/else state machine.
+
+We got paid to make it, so we didn't care, but we knew someone was losing money.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625208,1782097978,48625208,comment
+I can't wait for these AI companies to IPO and be harpooned.,news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625464,1782100556,48625464,comment
+"You know that feeling when you work on a feature for weeks or months and then something comes along and the feature is no longer needed or the project is cancelled?
+
+It's a pretty frustrating experience -- was it all for naught?  Maybe it's useful to vent about it a bit.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623344,1782081722,48623344,comment
+"I assume because it turns out it was a actual bullshit job, and they were probably proud of what they had achieved. They probably trusted and may have even got on well with their boss.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623532,1782083229,48623532,comment
+"One time I worked for a client who entire idea for a product was ""it's going to do the same as <specific popular open source dev tool>, except in Go and with GraphQL!"" They literally had zero vision beyond duplicating effort for no reason. During the first meeting I sat in, I asked them directly why someone would choose to use their version instead of the existing one, and they didn't have an answer. Something like one or two years went by before they decided to end the contract with us, and I never learned what they hoped to achieve.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625682,1782102621,48625682,comment
+That's the job: experiment until you find product-market fit... or die trying.,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624228,1782089407,48624228,comment
+And there is absolutely nothing wrong with that. It's what a healthy economy looks like.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623506,1782083069,48623506,comment
+"The real version is much more applicable, because we can’t see far, because we are depressingly shortsighted.
+
+In this regard, we aren’t standing on shoulders of giants, we are like an immense asshole of a dad climbing ontop of his young child’s shoulders to win a chicken fight in the pool while his kid drowns below.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623858,1782086047,48623858,comment
+"I like the analogy, but lets stretch it to the situation where workers can see that there is fraud and still do nothing.
+
+The passengers on the bus are not blameless if they know or have reason to know that the bus driver was drinking before or while they went down a road with pedestrian crossings.  They are not blameless if they take no action,  but to sit in the seats and wait to see if anyone gets hit or they all get away with it and arrive at the destination.
+
+Or if they remain in the seats after the first pedestrian and 'hope' it wont happen more.
+
+And how 'blameless' are the 'non-passengers' along for the ride to perform ongoing maintenance and provide fuel and snacks to the driver while on this imaginary trip to hell.
+
+So, I'm all out of 'you're not really the asshole' cards as we watch the whole kleptocratic SV system run Theranos' style over the total sum of human creative production.
+
+Anyone who participates in building the toolchains of tyranny is complicit in the abuse of people with those tools, even if it just a tiny bit.
+
+Sorry, not sorry, if that pricks the consciences of a few pricks; those that can feel shame are the better for it, and those who feel it not we must all be wary of.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625799,1782103628,48625799,comment
+"The defense and security-related sector is legendary for this. I had a friend who worked at a three-letter agency ~20 years ago who saw multiple colleagues quit, get hired by contractor firms and sold back to the agency to work on the exact same projects they had been working on as employees. They got a 2-3x pay bump, and the government paid 3-5x for their services. In one instance, my friend said, a guy clocked out on a Friday and came back to his exact same desk on Monday, with a new ""employer"" and a higher salary.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625337,1782099154,48625337,comment
+This is extremely common at govenments in the Netherlands as well.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625294,1782098637,48625294,comment
+"Have y'all hit the ""can genai do his job?"" phase yet...
+
+Early on I used to try to explain that things don't work as advertised. There are a lot of advantages but you need a human reviewing and directing.
+
+These days I don't even bother. Call it being desensitized to the bullshit, but I'm waiting for some fancy AI agent to take out stuff in a way that no one can do anything. Past that I don't see a way for C suite to wake up.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625022,1782096357,48625022,comment
+"Managers love the idea that contractors can be fired more easily than employees. Except that this flexibility comes at a cost; people insist on being paid more to have an insecure job.
+
+The uncertainty never goes away. You can pay someone else to suffer it, but it will always cost more than dealing with it yourself.
+
+And that can be ok. Just don't fool yourself into thinking you're getting a bargain.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624841,1782094681,48624841,comment
+I hope he was able to get a paybump each switch!,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624544,1782091867,48624544,comment
+"> Even with the best documentation people will build up knowledge that no one has
+
+I think that's the part management teams are missing. They assume that employees are just human resources and they can replace a senior engineer with a 100% equivalent one when needed.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624613,1782092514,48624613,comment
+"The same way cloud is about doing the exact opposite.
+
+Understanding a bit of accounting / corporate finance opened my eyes to many things.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624851,1782094769,48624851,comment
+Why are these always one letter off from what they actually are? Worldcom-> World-con. Madoff -> Made-off,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624252,1782089571,48624252,comment
+"Do people really have a duty to fix every wrong in the world? He reported it to the project head, and resigned. He ensured he wasn't a part of the situation.
+
+I don't think you have to be a full saint to fulfil your moral obligations. He ensured he wasn't implicitly participating and reported it to someone who had a responsibility to investigate/do something about it. That is a reasonable amount of effort to rectify the situation in my opinion.
+
+> Yes I know it’s not all that rare, BECAUSE people can’t be bothered to blow the whistle.
+
+The person you are responding to did ""blow the whistle"". They reported it to the project head. That is blowing the whistle.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625000,1782096158,48625000,comment
+"If you don’t have a duty to report, you don’t have a duty to report. You can’t predict what government prosecutors will do. If they start investigating and it turns out for whatever reason they can’t pin it on the boss, they could have pinned if on OP.
+
+Think about it logically. If you’re the prosecutor, the guy whose time is fraudulent is presumptively the criminal. It could very well be that he was actually the one who was engaged in the fraud, but went to the authorities to protect himself by making it look like his boss did it.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624641,1782092843,48624641,comment
+"Absolutely not. Honor does not pay the mortgage.  Whistleblowers have no real protection, despite laws saying they should. If you blow that whistle, you will be retaliated against, guaranteed.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625132,1782097190,48625132,comment
+"Now that you know, do you feel culpable?",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624162,1782088794,48624162,comment
+"What you know and what you can prove are different things.
+
+I think most people would blow the whistle if they had evidence of personal-enrichment fraud. Suspecting that incentives are producing strange outcomes is one thing; accusing specific people of criminal conduct is quite another.
+
+Hilariously, in the one case I heard about where an MD was eventually fired for taking kickbacks from contractors, the department then struggled to recruit competent staff. It turned out he had only been skimming from people who could actually do the job.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625436,1782100306,48625436,comment
+"Qui tam (and the federal false claims act) are brilliant, such an elegant solution to a classic problem in government (corruption).",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624639,1782092817,48624639,comment
+I decided to take the advice of my lawyers who specialized in the topic of government projects. Based on the budget someone could have easily gone to prison and it probably would have been me because it looked like I was billing 80-hours a week when it was just one of many projects and so I was actually billing ~20/wk. The $1M threshold wasn't an anecdote - at the time it really was the limit in project size for prison time.,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623581,1782083644,48623581,comment
+"> Spend the budget or next time people will ask why you need all that money when you didn't spend it last time.
+
+I've always heard of this nugget of wisdom but never really understood it. By punishing those who underspend (by making the next application harder), wouldn't you incentivise inflated research costs, or worse, fraud. Seems like a quick path to a positive feedback loop towards the degradation of trust in academic spending, leading to ""poor government efficiency"".",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623773,1782085301,48623773,comment
+But if someone doesn't need a big budget it makes sense to decrease it. It reduces efficiency if you force yourself to spend the whole budget.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623950,1782087049,48623950,comment
+"This is all simultaneously true and simultaneously disappointing. It requires a certain forfeiture of morality to be a part of this status quo. But, especially on grants between academia and the government, this very much seems to be the status quo.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623565,1782083486,48623565,comment
+I know someone who is an accountant for very wealthy people and quite a few seem to have useless children whose failing businesses they bankroll.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625182,1782097708,48625182,comment
+"I definitely had this feeling early on in my career, but it did flip around somewhere around halfway through.
+
+""We're not shipping? Well, that's a bummer, but also, what a relief! If building it that was this hard, I can only imagine how bad shipping it would've been; now we can delete that code and with it all of the maintenance we would've had to commit to for years.""
+
+The personal attachment just had to go eventually. It proved not to be terribly helpful or healthy anyways.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623424,1782082450,48623424,comment
+"> was it all for naught?
+
+I accepted a long time ago that it is all for naught :)
+
+Enjoy our time on this earth, do what we can, focus on people and it'll be alright",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623465,1782082738,48623465,comment
+"I worked at a company whose product was truly boneheaded. Without giving too much away, it’s the kind of technology that would have been useful if we lived in a world where smartphones weren’t being carried around by literally everybody.
+
+I knew this, but took the job because I was burned out and knew I could spend a year or two coasting and padding my resume with some interesting things.
+
+I came to the conclusion that the company was a grift, but at least they took care of their employees and included them in the profit part of it.
+
+We had startup perks that were basically paid out in cash when the pandemic hit. The “gym” perk became $500 in cash which could be spent on anything vaguely fitness related, like an Apple Watch. The commuter benefits rolled into our accounts which gave me free tolls for years afterward. Instead of taking all the money, they cut us in.
+
+So yeah, maybe frustrating if you expected your startup to be successful, but that’s so often outside of the control of any engineer. It’s always a crap shoot. Get your best offer and make the most of it. You can do resume driven development even in the shadiest of firms.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623481,1782082882,48623481,comment
+"So much of what I’ve worked on in my career has proven to be utterly ephemeral. I’ve learned not to dwell on it too much, in part because one of software’s great strengths is its malleability[0].
+
+However, I was quite surprised a few weeks ago, on a client project, to find in one of their repos a chunk of example code that I’d worked on 22 years ago.
+
+[0] Being real, a lot of the ephemerality actually stems from questionable commercial decisions, working on the wrong thing, etc. But some at least is a legitimate result of evolving markets and needs.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623479,1782082871,48623479,comment
+"At a small company, anyone can damage the company prospects. But product people have outsized negative impact when they are wrong.  They can tank the whole company in short order.
+
+Which is maybe as it should be, but it does pit agonized debates over detailed technical work in perspective.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623884,1782086320,48623884,comment
+"Per a friend, they are told to use more contractors in the government. Its also not clear if the contractor is actually making more money. Government benefits are significantly better than most contractors will give (I will be all of them).",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625724,1782103030,48625724,comment
+"Who actually pays for what and how is so mangled that if you want to reallocate someone to another project (or even just pay them out of a different pool of funds!) often the easiest approach is to rehire them through a contractor, or a different contractor.
+
+This is especially useful when projects are wound down. Let's say you've contracted to an org for support or management on a project that you want to kill,  you've already obligated some amount of funds, and you don't really want to make that organization angry by ripping millions away from them (the pool of contractors is not large). What to do? Well, you could take Joe and give him a raise by suggesting he work for the contractor instead of you directly. Money's already spent, anyways. So you save your own money that you can use for your pet projects or whatever, Joe gets a raise, the contractor doesn't get a termination that pisses everyone off. Everyone happy, right? Smh.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625855,1782104072,48625855,comment
+"> Past that I don't see a way for C suite to wake up.
+
+Didn't you mean to temporarily realign? I mean give it 2 years and another manager to show up, ready to get their bonus for the next attempt at it.
+
+That's our reality and how we've structured our markets",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625819,1782103767,48625819,comment
+"I've seen this happen because of accounting/corporate finance policy.
+
+Payroll is an ongoing commitment. Consultancy is a temporary service. Moving people from payroll to consultancy means they can reduce overhead in financial projections. Even though consultancy costs more, and employs the same people, it makes sense to do if it means you can convince shareholders and analysts that Opex will shrink in the future, and therefore profitability increase, and therefore the share price increases.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625330,1782099051,48625330,comment
+"A stable environment with a great culture has lower costs.
+
+But then they have to hire good managers and for that you need to be a good manager yourself.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625084,1782096821,48625084,comment
+Sometimes(most of the time?) that is the only way to get a pay bump.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625056,1782096632,48625056,comment
+"I worked for a large US bank that has a 10% biannual attrition target at all levels across the company. Twice a year they PIP 10-15% of staff, most of whom take a substantial buyout. Institutional knowledge is constantly being lost and experienced staff are being replaced with fresh cohorts of new grads, who then get replaced themselves right as they start becoming useful.
+
+I knew multiple people there who made more in signing bonus, pay during training, and severance than they made for work actually performed.
+
+The CEO is convinced that this is the path to ""top tech talent.""",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624783,1782094106,48624783,comment
+Normative determinism is the term for that,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625644,1782102154,48625644,comment
+Palantir are upfront!,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625944,1782105031,48625944,comment
+Scam Bankrun-Fraud,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624603,1782092458,48624603,comment
+"
+
+<pre><code>    If you don’t have a duty to report, you don’t have a duty to report.
+</code></pre>
+This is basically saying ""I have no morals of my own""",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625110,1782096993,48625110,comment
+"He just knows that someone on HN who is not using their real name has described witnessing government fraud at some unspecified point in the past and reporting it to the head of the project. He doesn't have any information about where it occurred other than probably the United States.
+
+He's not really in a position to act usefully on this information, so had no reason to feel any culpability for not acting. It is only an interesting question when put to people were in a position where they had to make a choice.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624340,1782090279,48624340,comment
+I'm supposed to dox this person or something?  What are you asking exactly?,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624513,1782091611,48624513,comment
+"Ages ago, my girlfriend at the time worked for a company that routinely got SIBR (small business innovation research) grants. Such grants made up part of her total workload.
+
+The crazy thing was that if she worked for 10 hours on SBIR stuff, then worked 40 hours on her normal work stuff (so overtime), the SBIR billing would get scaled down to 8 hours (that is, 25% of 40 hours). There would be no way to bill 80 hours.
+
+The other thing that seemed somewhat crazy is that it was also common to have multiple SBIR contracts going on at the same time. If they bought a $10K tool for SBIR grant #1 and SBIR grant #2 needed it two, they'd have to buy a second one. So the tool would be out, then when switching between work on the grants, the tool would go into a locked cabinet, then the second copy of the tool would get unlocked from a different cabinet. I understand that firewalling like that prevents a company from ""borrowing"" expensive equipment for their own work, but it lead to waste like I just described.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623812,1782085654,48623812,comment
+"Wait, did you get paid overtime when he modified your time sheet?
+
+I guess it may not be normal but I got straight time overtime when I worked for a contractor. Made those weeks I really did do 80 hrs nice. But if they have any system involved the fact you did not get paid for the time would be a big red flag.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625259,1782098365,48625259,comment
+You would have been fine: Your pay stubs reflected the correct time and your correct payment.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623664,1782084318,48623664,comment
+"If you were salary and not benefitting from it, there's literally no chance you would have gone to jail. This was the equivalent of panicking about running a yellow light in terms of overreaction. The only thing you had to do was write an email, cc your personal email, and tell your boss you think the punches are messed up and that they reflect more than you worked. Your boss would tell you not to worry about it and you're done.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625450,1782100443,48625450,comment
+"It makes zero sense to me either, yet it is an omnipresent influence in who gets tasked to what in my work. At my level, I do not know anyone who endorses it, they merely react to it.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624328,1782090145,48624328,comment
+But what if you need to save up to buy something that you can't afford in one year? Or you're trying to reduce cost in one place enough to hire a team to do some other project?,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624220,1782089334,48624220,comment
+"Is it actually true, or just a trope? Anyone in a position to manage hundreds of millions worth of projects is smart enough to know that some projects will run under budget.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623656,1782084252,48623656,comment
+"look at you you lucky devil, getting to delete code!",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624171,1782088923,48624171,comment
+Yep 90% of companies don't matter and don't affect things. Only 10% of people do. That's just the way the world works. There's no way to know before you start so just live while you can enjoy.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624167,1782088866,48624167,comment
+"Ok, but then honestly, spending 40+ hours/week in an office, doing work that's neither enjoyable nor useful doesn't seem like the best way to spend that time.
+
+It also feels like willfully abandoning the bit of agency you still have if you don't even try to understand why the world around you works like it does.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623530,1782083229,48623530,comment
+">but at least they took care of their employees and included them in the profit part of it.
+
+All good grifts let some ""little people"" in on it so they go to bat for it.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623892,1782086442,48623892,comment
+"Same same. I don't expect any of my product code to survive for very long.
+
+I suspect some of my open source contributions will live a long time. Not my personal projects that I make open source just in case, but the (very small) contributions to fix things in the dark shadows of established projects with longevity. Some of that will become obsolete and hopefully be removed, and some might get refactored eventually, but if the project is older than my career it's may well last beyond me.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624964,1782095751,48624964,comment
+"All true but every time I tried to help with an outsider's perspective -- and IMO us as engineers with systems thinking _can_ contribute -- I was told to shut up and stay in my lane (more politely than that but still crystal clear what's the underlying message + a clear show of we-will-not-debate-this-again).
+
+So let them do damage. I do what I am told, I have the strategic thinking but not many have made use of it. OK. It's their right. I still pocket a wage. They could have gotten more for their money but consciously chose not to. Who am I to stop them? (And not like I actually can.)",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624121,1782088546,48624121,comment
+A healthy economy permits the companies within it to fail.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624950,1782095657,48624950,comment
+"The contractor has better take home pay. For them, it's maybe a wash whether they get the extra pay or the better benefits, but what they are paid is only a fraction of what the government pays to the contractor's company. For the government, giving those benefits is definitively a much better deal than using a contractor.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625881,1782104294,48625881,comment
+"*Nominative Determinism. Named after John Nominative, who first proposed the effect.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625772,1782103383,48625772,comment
+"Having morals doesn't mean you must self-sacrifice. If you have no obligations, you have no obligations.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625344,1782099235,48625344,comment
+Why not float a company to buy the tool and then let that company charge money to lease the tool to the using companies for the specific non-overlapping period instead of borrowing? Leasing can't be prohibited too?,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624731,1782093643,48624731,comment
+I was salary.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623725,1782084871,48623725,comment
+Your faith in the criminal justice system amuses me.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625984,1782105405,48625984,comment
+"Think of it the other way: If you have been given a $1 million budget, as a manager, your job is to purchase $1 million of Useful Stuff.
+
+The rank above you has decided ""we need $1 million of software, go buy that."" They don't know exactly how much stuff costs, so they use a dollar value as a rough proxy.
+
+If, as manager, you cut corners to save money, you're doing the wrong thing. They want the software! They don't to keep want the money, that's why it was allocated in the budget. Go buy us more Useful Stuff!",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624384,1782090663,48624384,comment
+You buy it with financing in that case. And you fit your reductions and hires into the same fiscal year.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625747,1782103224,48625747,comment
+"Then you can argue why you still need the budget. It May make sense to temporarily allocate a bigger budget immediately to do those things instead of delaying, trying to save.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625243,1782098220,48625243,comment
+"I work as a federal contractor. It's very true (epistemic status: my managers and project leads tell me as much and I act accordingly, I don't deal with it directly nor understand the bureaucratic larger picture). You will not get funding from Department X again if you ask for more money on a project than you wind up spending. Now, is that the sin of overquoting, or the virtue of overdelivering? For some reason, every agency treats it as the former, and I haven't the foggiest idea why. My coworkers acknowledge how stupid and perverse of an incentive it is, yet treat it like a fundamental force of nature.
+
+Most solutions to this problem are essentially what the OP recognized as nakedly illegal---that is, exaggerating productive hours---but most contractors are savvy enough to do it in less auditable and more positively regarded ways, such as stretching out timelines (four 20-hour work weeks raise fewer flags than one 80-hour week), adding more chefs than the kitchen calls for, or funding unnecessary little side projects. Straight-up tampering with timecards is an impatient and dangerous way of achieving (IMO) the same wasteful evil as happens everywhere else in the public and private sector.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624356,1782090477,48624356,comment
+"The Dutch University of Delft systematically 'maximized' grants and shuffled the money between projects, according to investigative journalists of the NRC[1].
+
+1 <a href=""https://www.nrc.nl/nieuws/2024/02/15/het-subsidiepotje-moet-leeg-wetenschappers-tu-delft-zochten-jarenlang-grenzen-op-om-subsidies-te-maximaliseren-a4190305"" rel=""nofollow"">https://www.nrc.nl/nieuws/2024/02/15/het-subsidiepotje-moet-...</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623888,1782086404,48623888,comment
+"I work with people who are well smart enough to know that.
+
+It’s also still a reasonable question to ask “well, last year we budgeted $15M and you got acceptable results while spending only $14M; perhaps you only need $14M/yr…” And despite its reasonableness, many people would prefer to oversee a $15M/yr budget.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624042,1782087856,48624042,comment
+">40+ hours/week in an office, doing work that's neither enjoyable nor useful doesn't seem like the best way to spend that time.
+
+For almost everyone, working is not the best way to spend their time, it's just how they can afford the stuff they do the rest of the time. Obviously it's preferable if it's useful and/or enjoyable, but they're not necessary qualities.
+
+>It also feels like willfully abandoning the bit of agency you still have if you don't even try to understand why the world around you works like it does.
+
+Odd. ""Agency"" usually refers to the ability to exert will. Understanding would not seem to contribute towards that.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625631,1782101990,48625631,comment
+"Many people's enjoyment stems from knowing they do less work for more money than the people they grew up around.
+
+'Useful' is not even a thought that's ever entered their brain.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623724,1782084866,48623724,comment
+"> doesn't seem like the best way to spend that time.
+
+When the world starts paying people for the best use of their time, people will start prioritizing that.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624946,1782095621,48624946,comment
+"Same.  I’m lucky to have some execs who appreciate that product people have a specific point of view (or agenda) and as a result are willing to at least listen to my views, wrt defect rates, availability, etc., but also about the occasional product idea.
+
+At the end of the day, if they choose spend their magic beans on shitty features, I’m still getting paid.  Then again,  I’m at a larger company, not a startup.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625115,1782097026,48625115,comment
+Did someone disagree with that?,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625129,1782097173,48625129,comment
+"He did report, he chose to report to the choice he thought would have no motion.  He knew it was wrong, he consulted with what to do, then he chose the action that let him skate by while observing prison-levels of public fraud.  His entire monologue is self-serving while trying to maintain a facade of responsibility/ethic.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625383,1782099735,48625383,comment
+Shit. That does make it hard. I suspect you made the right move to protect yourself from drama.,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623734,1782084988,48623734,comment
+"i think anther scenario is more likely: you say you need a 1 million budget to run the IT department, but you only spend part of it, then next year if you ask for 1 million again, they will say, but last year you only spent 700k, so we are going to give you only that much.
+
+but the problem here is how budgets are assigned. instead of a fixed number it should have a lower and an upper bound. at least X, but no more than Y. the closer to you get the better, but next year the budget will be the same range. only if you drop below X you run into the above problem, but then it's much less likely and if you really spend that little something else is wrong or the budget really was to high.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624881,1782094969,48624881,comment
+Congratulations. Your budget is now permanently smaller because your appeals are completely irrelevant to the machine and you get to do less. Forever. Maybe you have to fire some people.,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625427,1782100197,48625427,comment
+I think a reason for this is suppose the next year you run into some difficulties so it requires 14.2M. Now you have to fight to request an extra 0.2M added to your budget that you wouldn't have to worry about if you had 15M.,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624188,1782089067,48624188,comment
+"What facade of reponsability? Their responsibility was not being complicit in the crime and they accomplished just that. It's not their responsibility to prosecute them, specially if it comes with significant risks to their life.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625975,1782105301,48625975,comment
+"Totally! And it drives me crazy to get very few questions and mostly positive ones if I underspend by 5-10% but going over by 1-2% is a massive problem.
+
+It’s little surprise what happens under such a system: logical people over-reserve.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624292,1782089816,48624292,comment
+Apertus – Open Foundation Model for Sovereign AI,news,hn story seed,hn:top:story,https://news.ycombinator.com/item?id=48622778,1782077383,48622778,story
+"Other fully open LLMs include Allen AI's OLMo 3.1 and MBZUAI's K2 Think V2, both of which have released their full training pipelines and datasets.
+
+Nvidia Nemotron is also an open training source model, though a portion of its dataset remains proprietary.
+
+Quoting lambda's comment:
+
+> Note that the Nemotron models are generally stronger than Olmo and K2 Think V2 (according to Artificial Analysis benchmarks), and there is a lot of overlap in their datasets (lots of datasets are based on the same sources with different filtering, Olmo and K2 Think V2 both have used some Nemotron datasets).
+
+> But yeah, Nemotron is a modern and fairly capable LLM, even the 122b is more capable than Deepseek R1 (a 671b model) on most benchmarks, and there's also the recently released 550b Ultra now.
+
+<a href=""https://news.ycombinator.com/item?id=48492439"">https://news.ycombinator.com/item?id=48492439</a>",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623127,1782079849,48623127,comment
+"I like the idea, and it has become more pressing that everyone outside the US think about tech sovereignty because the US has become an unsafe place to keep your data, but the impression I get from Apertus is that it moves at the speed of a committee. I have no expectation they'll deliver a competitive model. At least, not competitive with current models. Maybe competitive with models a year ago (though they haven't even done that yet, right?).",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623204,1782080521,48623204,comment
+"You might dismiss it as nothing but the Linux analogy does not work here either. It is more than that and direct threat to commercial AI labs and their business model. These labs are milking bunch of foundational papers for years now and the end is near.
+
+Going forward would be such open source, open data and open recipe models possibly someday even with the training being crowd sourced if not inference like the BitTorrent model.
+
+Lastly, even Chinese models (GLM, Deepseek, MiMax) work really really good and any user would testify that they do not miss OpenAI/Anthropic/Gemini at all if they're using those Chinese models which is argument enough that with such models, no one is going to miss Chinese models as well.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625808,1782103683,48625808,comment
+"Looks like their instruct models are Llama3.1 fine tune from last year. Is there any progress on new models?
+
+My last hope for soverign AI is from Chinese open models",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623004,1782078993,48623004,comment
+"Sort of interesting license not sure if anyone will do it long term.
+
+The training data and the Apertus LLM may contain or generate information that directly or indirectly refers to an identifiable individual (Personal Data). You process Personal Data as independent controller in accordance with applicable data protection law. SNAI will regularly provide a file with hash values for download which you can apply as an output filter to your use of our Apertus LLM. The file reflects data protection deletion requests which have been addressed to SNAI as the developer of the Apertus LLM. It allows you to remove Personal Data contained in the model output. We strongly advise downloading and applying this output filter from SNAI every six months following the release of the model.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624540,1782091828,48624540,comment
+"By far the most impactful product of the Apretus project are the people. To quote a memorable line from Dominique Paul (<a href=""https://www.thisiscrispin.com/"" rel=""nofollow"">https://www.thisiscrispin.com/</a>):
+
+> What most people miss IMO is that this is not a team who is doing this for the fourth time like virtually any other LLM provider and who could learn from its own past experiences. I bet if the team would do another model training they could get way better results at one fourth of the costs.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623524,1782083172,48623524,comment
+"For a model that claims to focus on many languages, it's quite unreliable when it comes to simple questions like ""how to say X in language Y"" or ""how to conjugate verb X in language Y"". It keeps hallucinating words that do not exist, and when corrected, it only hallucinates a new lie.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623188,1782080408,48623188,comment
+"A chat interface where you can try Apertus:
+
+<a href=""https://chat.publicai.co"" rel=""nofollow"">https://chat.publicai.co</a>",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623579,1782083629,48623579,comment
+"The previous version of this model has been pretty bad, but claimed to adhere to copyright laws. However, based on my testing, that's not true either. So in my view this is completely useless.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48622936,1782078564,48622936,comment
+"previous thread: <a href=""https://news.ycombinator.com/item?id=45108401"">https://news.ycombinator.com/item?id=45108401</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48622887,1782078233,48622887,comment
+"I am curious about how opt-outs and PII removal work.
+
+Who confirms those requests are legit?",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623654,1782084236,48623654,comment
+"I'm curious to know what stuff like this means for cohere? Their whole value prop is Sovereign AI. It seems they spent a lot of money developing models but own none of their own infra, what is the point of a country spending a lot of money on coheres solutions when stuff like this is becoming increasingly available and usable? Feels like I must be missing something here??",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623927,1782086804,48623927,comment
+"Allen AI do not get enough love. They are doing GenAI how it should have always been done.
+
+In fact, if the frontier companies had taken their approach, it would have started much slower, but I think we would be far more advanced by 2035. Instead we have a majority of society that wants to see AI fail.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624492,1782091482,48624492,comment
+Maybe I'll give Nemotron another try. Yesterday I used the latest one on OpenRouter and it was bad - worse than StepFun,news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624125,1782088566,48624125,comment
+"""the US has become an unsafe place to keep your data""
+
+I empathize with this but curious what would make any other country a better safehaven for your data? I personally like the EU's approach to data safeguards, but are there other locales/data protections you have in mind that would keep your data ""safe"".",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623308,1782081474,48623308,comment
+"Sovereign AI is not about using just one model. It's about using the right model for the right job, and getting them to talk through the solution TOGETHER before presenting the answer.
+
+If you want to mix models like this, check out <a href=""https://github.com/deepbluedynamics/nemesis8"" rel=""nofollow"">https://github.com/deepbluedynamics/nemesis8</a>",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623102,1782079641,48623102,comment
+"it probably doesnt know what language each set of words is referencing.
+
+i doubt they are including a lot of training data labeled with the language.
+
+""how to say X in language Y"" is a different task from saying X in language Y",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623633,1782084045,48623633,comment
+"As long as the following remains true, this release ends up a bigger contribution to science at large than most other models trained ""behind closed doors"":
+
+> Fully open model: open weights + open data + full training details including all data and training recipes",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48622955,1782078695,48622955,comment
+"I'm curious how you test; could you explain?  Do you have a set of factoids that should be subject to copyright, but are somehow literally (whole work) generated by the model in question?",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625721,1782103001,48625721,comment
+"It uses fineweb, which is derived from Common Crawl, which is an unlicensed scrape of web pages.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623199,1782080481,48623199,comment
+"> Instead we have a majority of society that wants to see AI fail.
+
+Do you talk to regular people? I work out of coffee shops routinely and literally like 90% of laptops have ChatGPT or Claude open. I was shocked at how many of my friends love the silliest of AI features (like Slack bot summarizing your day or your upcoming meetings), and a lot of decks, proposals, SOW's, etc. are (at least in part) generated with AI these days.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625655,1782102271,48625655,comment
+"Is there any evidence that ""a majority of society wants AI to fail""
+
+Or is it just vibes?",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625455,1782100467,48625455,comment
+Care to elaborate on this?,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625109,1782096992,48625109,comment
+"Fully agree with this and they were leading robotic learning as well even back to 2019.
+
+IsaacSim was (and might still be) the best robotic learning sim and I ran MLAgents.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624556,1782091998,48624556,comment
+"I think US is the only country that's asked to limit their frontier model access based on the Citizenship of the user.
+
+Let's say Gemini gets to AGI by tomorrow, will my Google account access, or Gemini apps access and data be blocked if I'm not a US citizen? (Anthropic did it with a 5% better model).
+
+If US is classifying the model access based on citizenship, that's similar to treating it as a Defense capability.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625237,1782098152,48625237,comment
+"Putting aside reliable rule of law, as others have pointed out, it seems unwise to keep your data in a country that has repeated threatened to annex or invade yours.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625802,1782103641,48625802,comment
+"Iceland and Switzerland are probably the best places to keep your data safe. I'd put Norway, Sweden, Germany, and the Netherlands after that, though I don't have much specifics on how good they are at privacy these days.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624147,1782088692,48624147,comment
+The rule of law exists in other countries in a way it does not in the US right now.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623417,1782082428,48623417,comment
+"No country is safe. You need to host your own end to end on your own infrastructure if you want to be free.
+
+Stallman was correct in the 80s and is correct now about libre software",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624570,1782092108,48624570,comment
+"Is a recipe useful if no one likes it?
+
+There are equally open, much more useful models out there: <a href=""https://artificialanalysis.ai/?models=nvidia-nemotron-3-ultra-550b-a55b%2Cnvidia-nemotron-3-super-120b-a12b%2Colmo-3-1-32b-instruct%2Colmo-3-1-32b-think%2Ck2-think-v2%2Capertus-8b-instruct%2Capertus-70b-instruct#intelligence"" rel=""nofollow"">https://artificialanalysis.ai/?models=nvidia-nemotron-3-ultr...</a>",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623274,1782081169,48623274,comment
+"There’s a few polls that have shown most people use AI, but they also dislike it.  I’m in that boat, where my company pays for my subscription, and I use it to be productive.  But I don’t really feel good about it.
+
+<a href=""https://gizmodo.com/people-hate-ai-even-more-than-they-hate-ice-poll-finds-2000731438"" rel=""nofollow"">https://gizmodo.com/people-hate-ai-even-more-than-they-hate-...</a>",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625680,1782102617,48625680,comment
+"I, as a US citizen, also cannot access claude fable.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625465,1782100567,48625465,comment
+"lol the new ""swiss banks"". store all your dirty data in digital swiss lockers",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624879,1782094957,48624879,comment
+Can you give examples?,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623925,1782086786,48623925,comment
+"You cannot access Fable because Anthropic can't reliably tell whether you are a US citizen. The govt order is based on export controls to non-US citizens.
+
+You can already imagine Anthropic working with a bunch of shady brokers to ""remedy"" this situation.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625767,1782103357,48625767,comment
+"Is this a good faith question? It would take several hundred pages to document even a fraction of the violations.
+
+How about deporting people without a hearing or opportunity to present evidence about their charges. And then violating the judges order to turn the planes around.
+
+How about systematically ignoring judicial rulings.
+
+How about detaining people based on the color of their skin and spoken language/accent.
+
+How about violating the emoluments clause of the constitution by accepting a personal airplane.
+
+How about sending your son in-law, who hasn’t been appointed to any office with the advice and consent of congress as required by the constitution.
+
+How about refusing to seat elected congress members for reasons for months.
+
+How about singling out companies like intel for targeted trade restrictions and then demanding equity in order to lift them.
+
+What about threatening to delay or deny a merger of a media company unless your ally is allowed to buy them.
+
+What about refusing to enforce the TikTok ban until you can arrange a buy out to an ally.
+
+What about a formal market with a known price for pardons and commutations.
+
+What about stating multiple wars without congressional approval.
+
+What about creating a fake department named Doge that withholds funds apportioned by congress and breaks contracts that have explicit obligations for payment that results in more termination fees and losses than the savings. All without congressional approval.
+
+How about threatening to withhold federal funds from states with governors of the opposing political party but not your own? Remember the president is supposed to execute the law congress passes not make law or arbitrarily enforce it based on their own political needs or values.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625670,1782102480,48625670,comment
+"Searching and seizure of your laptops, including your personal phones without a probable cause or warrant.
+
+Compel you to reveal your secrets, including your passwords by threatening to arrest and detain you without legal proceedings for an unspecified period.
+
+Deny your basic human rights, particularly at the borders, especially if you aren’t a citizen.
+
+And more.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625093,1782096880,48625093,comment
+"Illegal tariffs, executive usurping congress power of the purse, Noem funding herself and friends with a commercial from an unknown entity with tax payer money, people in ICE/FBI handing over undisclosed unaccounted money in brown bags, insider trading is rampant, using funds inappropriately to fly girlfriend places that isn't official business, illegally using private money to fund public projects, taking bribes from foreign nations like jets and such violating emulation clauses, passing no bid contracts to people you know, using the pardon power inappropriately to pardon crypto scammers and other white collar crimes, moving notorious Epstein related criminals to a low security prison without going through the courts, avoiding justice for sex crimes of the rich, using the DOJ as a political cudgel, and the list goes on.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624193,1782089099,48624193,comment
+"Wow, this is a bit obtuse.
+
+It is a commonly accepted ""fact"" right now, outside the US, that the US is not to be trusted (right now), due to some orange guy, and his mates, manipulating markets, running their mouths, doing all kinds of criminal and/or infantile shit.
+
+I'd say there is quite a bit of evidence for this all around.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624123,1782088559,48624123,comment
+"Hardly obtuse. It's good to be specific when making broad claims. The graft of Trump is a big problem, IMO, but the claim was larger than that, as being something about America's system of Law and Justice, and I don't see these as being completely busted (yet) by the Orange Man",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624692,1782093368,48624692,comment
+"Sorry but questioning that claim at this point verges on bad faith or credulity.
+
+Ask intel, paramount, TikTok or anthropic if they feel law will be applied equally to all companies.
+
+Ask the blue states that had fema funding withheld when it went to red states.
+
+Ask black families that haven’t gotten reparations when Jan 6 rioters that beat and killed cops to over turn an election will get almost $2b in reparations and then had the Supreme Court throw out their votes in Louisiana in the middle of an election to overturn the voting rights act, redraw districts, overturn their own case law and the principle that judicial review shouldn’t happen too close to an election so they could redraw the districts.
+
+Business leaders are sucking up to curry favor. That by definition isn’t the rule of law it’s the rule of dispensation. It’s the spoils system.
+
+If you have a counter argument you’d better make it now or you will tip your hand.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625766,1782103357,48625766,comment
+"It isn't completely busted, unless the Trump administration has a personal interest in overriding the law. As sometimes happens when some foreign power, or just a random politician in another nation, does something he doesn't like. Or, when Trump has a personal stake in some other outcome. Who wants to gamble that Trump won't decide to wreck your businesses, sabotage your defenses, or spy on European citizens? We now know most of the major tech companies won't object to information requests, and probably won't even reveal that they've given access to the US government. US citizens maybe still have some protections, but everyone else seems to be fair game.
+
+Frankly, I'm surprised there's not more urgency on the part of Europeans to reduce dependence on US tech. I don't like it. I'm an American in tech. But, the US can't be trusted, at this time. And, given how irresponsible tech leadership has been, in kowtowing to Trump, I don't see how they can reasonably be trusted, either.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624833,1782094609,48624833,comment
+It’s been cooked for longer than Trump. Al Gore won in 2000 and they stole the election. Everything that followed has been a complete fuckfest.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624790,1782094210,48624790,comment
+"They are moving swiftly actually. France announced the government is moving to Linux, several other countries are moving off of aws and Microsoft.
+
+I invest in startups and companies at every stage are losing contracts in Europe specifically for this risk. I can’t say who but it’s a multi front trend.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625829,1782103856,48625829,comment
+It’s not clear whether Europe has the capability to compete with US tech right now.,hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624993,1782096077,48624993,comment
+"any US tech?  not even for specific purposes?
+yeah, if there was some kind of forcefield around the US, most of the world would have tech troubles at one level or another.  but so would the US.
+
+and really, the topic here is reducing a transgressive President from infringing tech activities elsewhere (used to be mainly about surveillance, but then trump happened).",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625675,1782102538,48625675,comment
+"It obviously does not. But, there is nothing preventing it. The US has given away all of our foreign scientists, if Europe wants them. All Europe has to do to take the lead in tech is ramp up research spending by an order of magnitude or two to match what the US used to spend (the US still outspends Europe on research, even after massive haphazard cuts and disruptions). Europe also has to welcome immigrants. Another thing many European countries have not always been great at, and some recently have become quite bad about. The regressive nationalist right is ascendant in many places, including some European countries.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625288,1782098589,48625288,comment
+"I am going to ramp up building open source alternatives to every part of the stack. I am encouraging every YC founder to do the same. I am buying as much hardware as I can afford to have my own inference and training stack and funding researchers at Duke and CM to strengthen local and open source AI.
+
+I am also assembling the largest in home robotics training data set available which will be open source.
+
+Want to help?",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625964,1782105213,48625964,comment
+Help I accidentally a wigglegram,news,hn story seed,hn:top:story,https://news.ycombinator.com/item?id=48605561,1781920516,48605561,story
+"Somehow the extra motion seems to reduce the illusion of depth, it just seems like a disjointed animation to me.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625653,1782102243,48625653,comment
+"That was fun, and the script on github looks hand-written which is refreshing after having been reading AI-written code for months.
+
+I have 120k photos in iCloud that I'm sure have duplicates (I exported my library to Google Photos years ago and exported it back to iCloud). The iOS duplicate detection stopped flagging duplicates for me to merge a while back. I gotta do something like this script...",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625648,1782102219,48625648,comment
+"Includes repo for finding pictures taken from slightly different perspectives in a photo archive, and making wigglegrams from them.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625411,1782100004,48625411,comment
+"I imagine those to be like crack cocaine for people with ADHD, but I just feel like I'm being zapped watching them.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625763,1782103319,48625763,comment
+really cool. I imagine this will land as a filter on insta soon :D,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625407,1782099955,48625407,comment
+"Good idea, but the discovered image sequences are very different from the deliberately created examples at the top of the page.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625519,1782101099,48625519,comment
+Awesome,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625351,1782099344,48625351,comment
+It did nothing for me,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625942,1782105024,48625942,comment
+Sakana Fugu,news,hn story seed,hn:top:story,https://news.ycombinator.com/item?id=48624782,1782094098,48624782,story
+"You pay $200/month to Anthropic, $200/month to OpenAI, $200/month to Cursor, $200/month to $200/month to Google, and seeing that it didn't come to a nice round $1024/month, you pay $200/month to Sakana to coordinate it all, because why not.
+
+While you're at it, feel free to send me $200 as well, I'll generate a crypto address ending with ""AI"".",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625597,1782101640,48625597,comment
+"As a developer outside the US I think it's vital to have alternatives to OpenAI and Anthropic, but sadly this is not it. For $200/month you get < 3 hours of use per week, the API is extremely slow, and the output quality in my tests is nowhere near Fable. It's nowhere remotely near usable as a day-to-day workhorse. Very disappointing.
+
+<a href=""https://x.com/cortesi/status/2068898694238486658"" rel=""nofollow"">https://x.com/cortesi/status/2068898694238486658</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625727,1782103051,48625727,comment
+"ngl, I thought sakana.ai was doing cooler stuff than this. that said, the release of a product like this makes sense because it follows your natural intuition when using these models. The best way to use LLMs is to have at least two in your pocket, because the models do a good job at covering each others assets and filling in obvious model-specific blindspots.
+
+it's interesting that they're offering in the form of fixed cost subscription plans too. My impression was that the first party providers can do this because they api inference margins to the tune of 80ish percent. Anyone else orchestrating on top of these models have to pass through these costs or eat it themselves.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625578,1782101482,48625578,comment
+"Beta user: they piloted OpenRouter fusion before it was seen as the viable step. Everyone's understood for months now that having different models check each other is the best path forward.
+
+This gets you that in a nice neat package, without the underlying tinkering mechanics.
+
+If (big iff) the usage mechanics work out, then this is actually a really good anti-big-model strategy.
+
+They'll be incentivized for your success, not token-maximizing for their investors.
+
+The team is super smart too. What's not to like?
+
+Wishing them the best on launch.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625804,1782103667,48625804,comment
+"This is a joke, right?",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625486,1782100787,48625486,comment
+"Their research around building a domain specific model is pretty cool, it's kind of like Karpathy's autoresearch but pointed at deciding the optimal model to use at each step of the inference.
+
+If cost becomes an even bigger problem being able to choose ""best performance possible"" or ""strong but cost effective"" will be useful.
+
+<a href=""https://arxiv.org/pdf/2512.04695"" rel=""nofollow"">https://arxiv.org/pdf/2512.04695</a>",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625576,1782101469,48625576,comment
+"> Frontier-level performance without single-vendor dependency. [...] Plug collective intelligence directly into your workflows today with a single API.
+
+Does multiple vendors run this ""single API"" or how is this not replacing a single-vendor dependency for another single-vendor dependency?",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625312,1782098810,48625312,comment
+So basically... openrouter?,news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625104,1782096943,48625104,comment
+"Reminds me of <<a href=""https://github.com/irthomasthomas/llm-consortium"" rel=""nofollow"">https://github.com/irthomasthomas/llm-consortium</a>>",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625298,1782098657,48625298,comment
+Seems kinda underwhelming considering they raised like $400M.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625429,1782100248,48625429,comment
+Can someone explain this in layman terms? I don't understand any of it,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625540,1782101236,48625540,comment
+Isn't this what perplexity is?,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625401,1782099930,48625401,comment
+"TIL: I just found out that base58 disallows I (capital i), l (lowercase L), O (capital o) and 0 (zero), so I could only generate GrxoJt4eNXE2QaQ55iPSa7hhiYdzCo8ZeAuokmh2Cai.
+
+(don't send anything, sharing only because of the base58 fun fact I didn't know)",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625618,1782101861,48625618,comment
+Or use openrouter and switch to model you want to use..(i think so),reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625945,1782105031,48625945,comment
+"Pay $0 to run a local model or even a cheap DeepSeek V4 model via their API which is close to free per million tokens.
+
+These prices are just going to get raced to $0.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625674,1782102537,48625674,comment
+"if you've used codex or claude, how do the usage limits on fugu feel compared to the pro plans on either? honestly wouldn't mind subscribing to this if it's as generous as what codex is giving me monthly, which seems unrealistic.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625994,1782105592,48625994,comment
+"OpenRouter Fusion is basically ask N models + synthesizer step.
+
+This is ask a special orchestrator they built, which is in front of a bunch of models, which model would suit the request best.
+
+Regular Fugu seems to be just ""pick the best model and route the request there""
+
+Fugu Ultra can generate like a little mini workflow/plan instead to achieve a result
+
+1. Ask GPT to derive the math.
+2. Ask Opus to check for implementation/security issues.
+3. Ask Gemini to synthesize or resolve disagreement.
+4. Return final answer.
+
+I could be wrong but seems to be that at a glance, so I think it's more dynamic than OpenRouter Fusion.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625361,1782099466,48625361,comment
+"links to two papers with at least enough apparent quality and novelty to get into ICLR 2026
+
+> So basically... openrouter
+
+:skull:
+
+i now really wonder how many people of the public understood my thesis defense lol",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625536,1782101231,48625536,comment
+"Fugu Ultra <<a href=""https://console.sakana.ai/models#fugu-ultra"" rel=""nofollow"">https://console.sakana.ai/models#fugu-ultra</a>> sounds similar to GPT-5.5 Pro or Gemini 3.1 Deep Think .
+
+Is there any official source that could confirms if Fable (or Mythos) is parallelized test-time compute (like GPT 5.5 Pro) or sparse Mixture-of-Experts (MoE) transformer combined with a multi-agent, inference-time compute scaling architecture (Gemini 3.1 Deep Think)?",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625358,1782099429,48625358,comment
+"400m is the new 400k!
+Just look at the other company evaluations and how much they raised vs what they delivered",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625750,1782103248,48625750,comment
+"It's similar to this: <a href=""https://openrouter.ai/blog/announcements/fusion-beats-frontier/"" rel=""nofollow"">https://openrouter.ai/blog/announcements/fusion-beats-fronti...</a>
+
+Basically, if you combine a bunch of near-frontier models (like GPT 5.5, etc) you can get performance that sometimes surpasses top line models like Claude's Fable.
+
+Sakana seems to have a separate approach using a domain specific model to perform the model routing step.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625592,1782101578,48625592,comment
+"Maybe. But for now it's fascinating how $200/month has kind of become a normal tier.
+
+It's similar to how AirPods normalised all of us having $300+ headphones. All of us would have scoffed at the idea a decade ago.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625691,1782102699,48625691,comment
+"Not while the hardware required to run a local model at an acceptable speed costs way more than $200.
+
+Guess what, the big players are hoarding all the RAM and GPUs so that other people can't afford decent hardware. It's working out beautifully for them!",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625733,1782103116,48625733,comment
+Many people here spent a lot more than $300 on headphones long before AirPods appeared.,news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625734,1782103116,48625734,comment
+"Those were hobbyists, audiophiles, professionals, artists (recording, performing, etc.).
+
+They are talking about a much larger group of people.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625973,1782105287,48625973,comment
+"I had a really nice Sennheiser before that, too. But now you hop on the subway and everybody sports one.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625843,1782104005,48625843,comment
+Everything is logarithms,news,hn story seed,hn:top:story,https://news.ycombinator.com/item?id=48622626,1782076232,48622626,story
+"The baseless log here is just a torsor [0]!
+
+Lots of things are torsors: position, currency values, calendar dates etc. the vales themselves are arbitrary, and translating/scaling them by some value doesn't make a functional difference. Torsors let us talk about these things without needing to make such an arbitrary choice a priori.
+
+In the case of baseless logs, the underlying set is ""information units"", i.e. log 2 is bits, log e is nats, log 10 is digits, etc. The conversion factors give us the torsor's group, and picking a privileged unit is just a trivialization of the torsor.
+
+The vector division notation is, similarly, encoding a g-torsor in precisely the same way as length units are.
+
+The examples so far are all torsors with abelian groups, but specifying position both requires choosing an origin and a length unit. The group of this torsor is a suitable semidirect product between translation and scaling, which gives a non-abelian group.
+
+Most of the time we just implicitly choose a trivialization, which often causes confusion because it identifies objects with operations on them, e.g. conflating vectors as positions with vectors as translations. The author's treatise on problems with geometric algebra [1] even brings up this point!
+
+[0]:<a href=""https://math.ucr.edu/home/baez/torsors.html"" rel=""nofollow"">https://math.ucr.edu/home/baez/torsors.html</a>
+
+[1]:<a href=""https://alexkritchevsky.com/2024/02/28/geometric-algebra.html"" rel=""nofollow"">https://alexkritchevsky.com/2024/02/28/geometric-algebra.htm...</a>",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625494,1782100854,48625494,comment
+"Logs are awesome. I started a math textbook from the 1920's a while ago, and all the calculations relied on tabulated logs, where you would convert the number to a log in a table to reduce the operation's degree, then convert back to the ordinary representation. This would reduce operations like finding cubed roots to division, would could be converted to log-log to be further reduced to subtraction before you would restore to ordinary notation. It feels like you're using a magic wormhole or something when you're doing this stuff by hand, it's really neat.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623546,1782083404,48623546,comment
+"This essay needs a type system. Every time it says “log” it should say: log of what, into what?
+
+It’s like audio where people say ""dB"" as if it answers the next question. Relative to what, measured how, and weighted for whom?
+
+Author should brush up on <a href=""https://en.wikipedia.org/wiki/Lie_theory"" rel=""nofollow"">https://en.wikipedia.org/wiki/Lie_theory</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623317,1782081548,48623317,comment
+"I think what's going on with the complex logarithm is basically the same as the logarithm that outputs the set of all possible bases for a vector space. The complex logarithm produces a Z-torsor, and the basis logarithm produces a GL(V)-torsor. There's probably some way to represent a choice of branch cut as a part of the choice of the base of the complex logarithm, and similarly the choice of a specific basis as part of the choice of base of the vector space base logarithm.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624619,1782092579,48624619,comment
+"This sentiment (not necessarily the content) is what I'm striving to communicate with Mag World[0] (website and podcast so far).
+
+[0] magworld.pw",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624446,1782091128,48624446,comment
+I can't believe he called normal logarithms 'based',reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625061,1782096649,48625061,comment
+All this would be way more interesting if it actually helped to demonstrate a novel mathematical fact. Right now it's more like notational play.,news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624887,1782095032,48624887,comment
+"Does this answer the question of why we see hyperoperations until exponentiation in physics, but not higher?",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623435,1782082528,48623435,comment
+"That's a lot of ways to think about logarithms.
+
+Logarithms are laughably simple once you've fully internalized the meaning of the log function; it simply answers the question:
+
+""To what power must I raise the base to get the argument?""
+
+This is why the output tapers out as you increase the argument; because even if you increase the argument exponentially, you only need a fixed increment in the power to reach that number... So if you increase the argument only by a fixed amount (linearly) instead of exponentially, then it makes sense that the output will grow sub-linearly.
+
+I remember when I was doing algebra with logs many years ago at school, I was applying rules to remove the log from one side of the equation.
+
+Then when I got to uni, I had to revise the rules but it was kind of silly of me because those rules can be trivially derived if you just think about what the log function means. Turns out I had been solving equations with logs throughout school without understanding what they even meant... It's only at university that I actually bothered to learn them.
+
+Actually TBH. I didn't even fully understand powers for some time even though I was doing calculus with them at school. I only fully understood powers once I properly internalized the concept of k-ary trees as a proxy.
+
+It's one thing to be able to apply something, another to understand it. And I think to innovate with something, as a tool, it's not enough to be able to apply it. You must understand it.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623397,1782082205,48623397,comment
+"Look, the whole thing actually makes sense and the core idea is pretty cool because it's true that a lot of stuff in math looks identical. But in my opinion this is way too much of a macro-level overgeneralization and you risk throwing everything into the same pot, which ends up diluting the actual point of things.I mean, if you take a hammer and a meat mallet, at the end of the day they're both chunks of metal used to hit stuff, but if you bunch them together without making any distinction, you lose track of why you use one to drive nails into a wall and the other to prep cutlets.Saying everything is just one big logarithm is a nice mental exercise, but I feel like it flattens out the differences too much and makes you lose the practical utility of the individual math tools, which are meant to solve completely different problems.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623171,1782080307,48623171,comment
+"I do know about torsors actually but I didn't think to link it from there. I guess I don't find the term very useful; it feels like things are still hard to think about even after you know it's a torsor!---but also, I think I need to get more familiar with the concept, because the other commenter on here who described my basis-logarithm as a ""GL(V)-torsor"" really said it much more succinctly than what I was hacking out manually.
+
+Regardless of the terminology, I thought it was interesting because I have never seen the logarithm thought about in that way.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625815,1782103714,48625815,comment
+"Thanks for sharing, very interesting. I wonder how this maps to swe",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625842,1782103996,48625842,comment
+The physical version of that magic wormhole is called a slide rule.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623592,1782083736,48623592,comment
+Got a PDF? I love old books like this.,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625148,1782097301,48625148,comment
+care to share the name of the said book?,news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623646,1782084145,48623646,comment
+"The important properties of the logarithm are structural: we usually do not care about units or bases, except when carrying out an actual numerical computation.
+
+As developed in the article, informally, but somewhat sufficiently, the change of  base formula shows that the choice of base is largely irrelevant: different bases give equivalent logarithms up to a constant factor.
+
+The Taylor expansion of exp gives a more intrinsic and general definition of the exponential function. This allows exp to be generalised structurally to many algebraic settings, provided the relevant convergence conditions are met: for example, the complex exponential and its many possible logs, the matrix exponential, and so on…",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624440,1782091086,48624440,comment
+I still don't understand why audio dB are negative. That's relative to what? What happens at 0dB?,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624819,1782094493,48624819,comment
+"The first section details how the author thinks of ""log N"" with no base as an abstract object rather than a number. Or what are you referring to?",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623428,1782082461,48623428,comment
+"Interesting, it did not occur to me of those as two instances of the same phenomenon. Although I still find the complex analytic one hard to think about.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625864,1782104174,48625864,comment
+"I read this kind of essay as a certain part of the arc by which new thoughts are formed: an act of large-scale pattern matching, laying out a bunch of cases which resemble each other, searching for the essential basis of the resemblance.
+
+To post such a pattern allows the thought process to become distributed. Perhaps someone else will see the insight.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625120,1782097056,48625120,comment
+"I think that's more about integrations/differentials not producing them (generally speaking). Physics likes to deal with integrals and differentiation as you calculate change over time or over spatial dimensions.
+
+Eg. the integral of x^10 is x^11 / 11 + c. No hyper-operation appears and it's just another exponential (with a division).
+
+The integral of log(x) is xlog(x) - x + c. So still basically just a logarithm
+
+Even the integral of 2^x is just 2^x / log(2). Still basically the same thing.
+
+There's no easy way to pull a hyper-operation out.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623642,1782084115,48623642,comment
+What made you want to understand it or did it happen upon you in college,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625857,1782104082,48625857,comment
+"I'm a programmer so to me this brings to mind the idea of classes and subclasses. A program is implemented by having a set of classes. The classes can be organized into a class-hierarchy where they inherit methods from their ancestor-classes.
+
+Now assume originally you did not have the feature of inheritance in your programming language so you would just create all the classes you need without orgnizing them into an inheritance-tree. Then you upgraded to a language that doe shave inheritance and you wanted to refactor your program to omit duplicate definitions of methods.
+
+What kind of class-hierarchy would you come up with? There is no single way to do it. Some ways are better than others. There migh be more than one optimal way.
+
+Same goes with generalization general, it is part of the language we create to describe things and there are many different languages we may come up with, some simpler, some more difficult to understand.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625783,1782103480,48625783,comment
+"Another neat application, if a bit simplistic, are these mechanical paper computer that let you figure out your body-mass-index.  They are basically two disks with logarithmic scales on them that you rotate relative to each other.  Like a slide-rule, but circular.  I think you can find them under the name 'BMI wheel'.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625190,1782097742,48625190,comment
+"Here you go:
+
+<a href=""https://www.google.com/books/edition/Trigonometry_for_Navigating_Officers/lxHcz_4G1FsC?hl=en&gl=US"" rel=""nofollow"">https://www.google.com/books/edition/Trigonometry_for_Naviga...</a>
+
+See my other comment:
+
+<a href=""https://news.ycombinator.com/item?id=48623646"">https://news.ycombinator.com/item?id=48623646</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625216,1782098028,48625216,comment
+"Trigonometry for Navigating Officers by WP Winter
+
+<a href=""https://www.google.com/books/edition/Trigonometry_for_Navigating_Officers/lxHcz_4G1FsC?hl=en&gl=US"" rel=""nofollow"">https://www.google.com/books/edition/Trigonometry_for_Naviga...</a>
+
+I found this book because I was a little rusty on my trig and most celestial navigation texts will just throw the PZX equation (and others) at you without breaking down what's actually being done with it on a mathematical level...it's just kind of treated like a magical black box without any discussion, and I'd rather have a complete understanding of what I'm doing and why. Having an application-specific approach also makes it a lot easier to learn.
+
+I'm using it with Norie's Nautical Tables, which has the log tables and a whole lot else:
+
+<a href=""https://bluewaterweb.com/product/nories-nautical-tables-2025-edition/"" rel=""nofollow"">https://bluewaterweb.com/product/nories-nautical-tables-2025...</a>
+
+I'm sure there are plenty of free PDF's of log tables you can find though.
+
+(I believe they used log tables on boats primarily because it's easier to use than a slide rule when everything is constantly rocking back and forth.)",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623749,1782085128,48623749,comment
+"> The important properties of the logarithm are structural: we usually do not care about units or bases, except when carrying out an actual numerical computation.
+
+Units are important as a sort-of type system, even at the conceptual level.
+
+You are right that bases are not as important conceptually.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625195,1782097818,48625195,comment
+"Well, the brightness of celestial objects is also sometimes negative:
+
+> The apparent magnitude of known objects can range from −26.832 for our Sun to about +31.5 for objects in deep space imaged by the Hubble Space Telescope.[3]
+
+See <a href=""https://en.wikipedia.org/wiki/Apparent_magnitude"" rel=""nofollow"">https://en.wikipedia.org/wiki/Apparent_magnitude</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625198,1782097857,48625198,comment
+"0db is usually defined as the loudest sound that the audio system can produce.  Hence, everything else must be negative.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624977,1782095936,48624977,comment
+That is dB full scale where 0 is an absolute ceiling and you can deduct from there.,news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624968,1782095800,48624968,comment
+"The first section is the good part.
+
+The later reuse of “log” across valuations, dimension, vector fields, orders of vanishing is not so good. Those may be related ideas, but each needs a type signature: from what, to what, and preserving which operation?",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623513,1782083120,48623513,comment
+"More specifically, 0 dB is the loudest sound the audio system is rated to produce without distortion. It's common to be able to actually drive systems harder than their specified engineering limits, which is why meters have a short positive dB section marked in red.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625646,1782102191,48625646,comment
+"Of course, typical of the wonderful ambiguity of decibels, 0 dB is also usually defined as the quietest sound that the human ear can perceive.
+
+<a href=""https://en.wikipedia.org/wiki/Absolute_threshold_of_hearing"" rel=""nofollow"">https://en.wikipedia.org/wiki/Absolute_threshold_of_hearing</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625275,1782098500,48625275,comment
+"Or, to say a little more explicitly what you're getting at: when you take a logarithm of some quantity, log x, x absolutely must be unitless. There's no way whatsoever to take a logarithm of something with a unit attached. (This is an important and useful dimensional analysis check in formulas and long calculations!)
+
+So what do you do in practice? You have to normalize: you don't calculate log x, but instead log x/U for some scaling unit U. It's typical for U to be something like 1 mV or 1 W in electrical engineering, for example. This is completely legitimate, but it does mean that the thing that comes out needs a corresponding unit attached to it: dBmV, dBW, et cetera.
+
+And it's really kind of important to be careful about that.",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624157,1782088776,48624157,comment
+"That's why important to give the scale. dBfs is full scale level, and db SPL is sound pressure level.",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625555,1782101337,48625555,comment
+There is minimal downside to switching to open models,news,hn story seed,hn:top:story,https://news.ycombinator.com/item?id=48622518,1782075361,48622518,story
+"> Open models are served via various means, some by the companies that released them and some by third parties like OpenRouter. Unfortunately, both of these  routes are dodgier in terms of privacy and data sharing, and I would not feel the same comfort sending API calls containing client or confidential data to them.
+
+That's why I'm using eurouter.ai with the following routing rule for all my requests:
+
+<pre><code>  {
+    ""model"": ""glm-5.2"",
+    ""models"": [
+      ""deepseek-v4-pro"",
+      ""deepseek-v4-flash""
+    ],
+    ""provider"": {
+      ""allow_fallbacks"": true,
+      ""data_collection"": ""deny"",
+      ""data_residency"": ""EU"",
+      ""max_retention_days"": 0,
+      ""eu_owned"": true
+    }
+  }
+</code></pre>
+Sure, it's quite expensive, but at least on a legal side data privacy is ensured. I trust them more than e.g. Anthropic, OpenAI or OpenRouter.
+
+Personally, I find it morally unacceptable to use U.S. AI tools, because I do not want to support them financially and thus support the crimes they are involved in[1].
+
+[1]: <a href=""https://news.ycombinator.com/item?id=48512339"">https://news.ycombinator.com/item?id=48512339</a>",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625716,1782102952,48625716,comment
+"I think it's interesting that people write off open weight models because they're ""a few months behind"" proprietary models.
+
+I know LLMs move at the speed of light (especially these past few quarters), but if Opus and GPT ""a few months ago"" were really like open weight models, then there's really no reason to not switch, especially for those who were using these models a few months ago.
+
+Your codebase didn't change, so use the open weight model. Don't move the goalposts.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624096,1782088294,48624096,comment
+"Claude started becoming useful for my coding purposes after it hit version 4.6. After that sure some nice to have additions but I think if I had 4.6 sonnet & opus as open weights, I would not need something more.
+
+Having played a bit with Fable, reinforced the above.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625982,1782105362,48625982,comment
+"The headline says one thing, then the article text says this:
+
+> I’m hoping it’s going to be minimal.
+
+I have multiple subscriptions and I pay per token to try out different LLM providers through OpenRouter. I also run open weight models locally.
+
+I just can’t agree yet. The models from Anthropic and OpenAI really are that much better than anything else. The open weight models must be universally benchmaxxed across the board because my real world experience with them is very different than what the benchmarks imply. I get downvoted a lot for speaking about my experience because I don’t think it’s the reality that people want to hear right now, but it’s true for complex work.
+
+I do think there are a lot of easier tasks that can be handled appropriately by the open weight models in the hands of a skilled operator. If an entire job is simple enough that you wouldn’t hesitate to hand it off to a junior with a little supervision then any model will do. However for a lot of the work I do, even Opus 4.8 on Max requires a lot of attention and extra steering and review to keep it on track. Fable did, too, though to a lesser degree. When I try to use the big open weight models (hosted, because they’re not running at reasonable speeds locally at a quantization I can tolerate) it feels like I spend more time waiting while they burn tokens for output that I probably have to reject anyway, at least for the bigger tasks. I wish they were there, but that’s not the case yet.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625142,1782097250,48625142,comment
+"I’ve been wanting to get better acquainted with local inference but I don’t have the hardware, which has made me think about something I haven’t seen discussed, which is local collaboratives. The economics makes it seem like a group of people joining together to run good hardware and an open model might make sense, but I haven’t seen anything like this mentioned. Have I been missing it?
+
+I think it would be pretty neat to launch a service helping people who wanted to participate in something like that locate one another.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625242,1782098220,48625242,comment
+Sure. But OpenAI is the same price. Why would I pay $18/month for z.ai when OpenAI is $20/month?,news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624965,1782095754,48624965,comment
+"Have you read about Opencode Go? They are great provider for open model, like GLM 5.2, Deepseek v4 Pro, Kimi 2.7 Code. You should give it shot to them :-)",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624490,1782091450,48624490,comment
+"Open source models are still not good enough for now, but with the current speed of one new SOTA every two months, by this time next year we will definitely have cheap open source models at least as good as Fable :)",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624700,1782093408,48624700,comment
+"I think the frontier will command premium for sometime just as slight better software developers were 10x's vs their peers as their architecture & development strategies and code approach compounded quickly. One less error per block of work compounds quickly.
+
+Sure, there may be some cases and reasons for local models and industry is so large they will continue to make progress and gather economic value and users for specific use case; but frontier will command vast majority of the economic value distinct from Linux and open source where the model created better than proriatary economic incentives around development",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624249,1782089567,48624249,comment
+"Is it just me or is half the article missing?
+
+I enjoyed the first part though",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624038,1782087829,48624038,comment
+"I think once the hardware process comes down and these mini DGXs become cheaper, and by then open models still be smaller and better, there is going to be less and less reason to use the providers. 
+CEOs are already complaining that they are costing too much. There are also large organisations like Banks which can't use external services and are already looking at internal housing. 
+it's a good thing so the big AI companies just went IPO as once the self hosting trend kicks in they are going bust.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625043,1782096517,48625043,comment
+"But, what model are you using?
+
+and what hardware are you using?",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623937,1782086941,48623937,comment
+"Every new proprietary model is ""groundbreaking"" and ""look, it just solved task X that no other model could solve,"" only to be referred to as ""that crappy previous-generation model"" a month later.
+
+So yeah, I'm totally fine using Kimi-2.7, GLM-5.2 or Deepseek-v4. I think we've already hit the ceiling and most improvements now seem to be from harness improvements and slightly better RL to improve reasoning/tool calling.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624496,1782091506,48624496,comment
+"> I think it's interesting that people write off open weight models because they're ""a few months behind"" proprietary models
+
+I experiment a lot with the open models and I’m getting tired of this trope. I’m not yet convinced that even the best open weight models are equal to Opus from “a few months” ago.
+
+I know what the benchmarks say. I had higher hopes. My real experience just doesn’t match the benchmarks.
+
+I also do a lot of work that even Opus 4.8 struggles with. When even the cutting edge LLMs aren’t all the way there yet, my motivation to switch to something even further behind just isn’t there.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625155,1782097406,48625155,comment
+The only reason I'm on HN right now reading this post is because the Anthropic's API is down... so there's another point for self hosted.,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624789,1782094204,48624789,comment
+"We have a provider with Deepseek V4 flash at our work. It can handle 95% of the ""actually functional"" workload at a tenth of the cost. I still pull up beefier ones sometimes, but that's after some consideration.
+
+The moat is so flat, it only gives +1 food and +1 production. +1 gold with a road.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625339,1782099188,48625339,comment
+"Intelligence is maybe a few months behind. But cost sadly is further behind. GLM-5.2 has a deceptively high cost during day-to-day usage for e.g. coding because 1) it has to think a ton more than GPT-5.5/Opus-4.8 to get to competitive results; 2) many providers are still figuring out caching; and 3) API pricing for Codex/Claude can be as high as 40x more than subscription pricing, which distorts the market.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625479,1782100666,48625479,comment
+Do you have any example?,reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625746,1782103221,48625746,comment
+"There are plenty of providers of open models that offer very affordable rates.  Generally, I recommend looking at OpenRouter since they track various metrics for the various providers.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625364,1782099495,48625364,comment
+"The reason you don't see more of this is because everyone does the math, realizes it's not a good deal, and then gives up on the idea.
+
+There's a post at the top of /r/localllama about this exact math right now: <a href=""https://www.reddit.com/r/LocalLLaMA/comments/1ubrcwj/tokenomics/"" rel=""nofollow"">https://www.reddit.com/r/LocalLLaMA/comments/1ubrcwj/tokenom...</a>
+
+TL;DR: Running GLM 5.2 is going to cost about $20K minimum, and that's going to be painfully slow compared to the cloud hosted versions. Even the estimates where the server is computing tokens 24/7 you can't break even for several years.
+
+The only reason to run locally is if complete data privacy is your top concern. You pay a high premium for that.",hot_take,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625527,1782101180,48625527,comment
+Open models hosted in Cloud???,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625292,1782098631,48625292,comment
+"One big advantage I’ve found — people get attached to models (including me). With open models if you find one that works perfectly for you but the next version doesn’t, you can run the old one forever (or someone will for you)",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624974,1782095919,48624974,comment
+"<a href=""https://news.ycombinator.com/item?id=48618455"">https://news.ycombinator.com/item?id=48618455</a>",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625448,1782100423,48625448,comment
+"Youre clutching at straws.
+
+Ultimately its a financial game. Open source is far cheaper so it already has an upper-hand. Frontier models have to justify financially why they are worth the additional spend.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624660,1782093004,48624660,comment
+"10x developers were not slightly better than their peers, they were vastly superior and faster. OTOH, the lead of frontier llms is diminishing as training is getting diminishing returns.
+
+Also, on that note. Not every company needs 10x developers, just as not every task needs frontier llms. Ultimately, operating costs will be the largest contributing factor.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624816,1782094463,48624816,comment
+"yeah, on a 96GB Mac Studio and Gemma+Qwen, it's definitely fully doable. fully doable but not really for coding on 16GB. but svelter models and cheaper (eventually) hardware are coming!",reaction,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48623952,1782087085,48623952,comment
+"Not only that, but to me it seems that after a week the intelligence is being downscaled or routed. Maybe because of lack of capacity",analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48624988,1782096039,48624988,comment
+There's at least the possibility that they intentionally degrade the models as time passes. We can't really verify that we're getting what we're paying for all of the time. All the more reason to invest in local inference.,analysis,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625126,1782097105,48625126,comment
+"There's also a lot of benchmark trickery going on, it's becoming harder to see how the latest models really improved.
+
+The top models also seem to have inconsistent performance depending on the time of day and how far we are from the next release.",news,hn comment seed,hn:top:comment,https://news.ycombinator.com/item?id=48625225,1782098090,48625225,comment

@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+torch
+transformers
+datasets
+accelerate
+gradio
+matplotlib
+seaborn
+requests
