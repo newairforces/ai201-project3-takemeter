@@ -298,3 +298,7 @@ This repo now contains the public-source data pipeline, the balanced Hacker
 News seed dataset, and the pasted Colab evaluation artifacts. The remaining
 manual task is to copy the notebook's per-example sample classifications into
 the README if you want that subsection fully complete.
+
+## LOOM Video
+
+https://www.loom.com/share/e9728ce4851b4b69bbb9779c0a7c8c7d
